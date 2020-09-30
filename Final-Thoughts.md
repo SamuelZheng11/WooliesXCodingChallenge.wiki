@@ -1,0 +1,2 @@
+I quite enjoyed this exercise as it gave me the opportunity to test my knowledge of the full process of deploying an application.\
+I know that there may be decisions that people may disagree with and I happy to discuss them why I made them and have my thought and thought processes changed!
